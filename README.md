@@ -1,29 +1,30 @@
-## THE INFORMATION FUNDAMENTAL MODAL - IFM ##
+THE INFORMATION FUNDAMENTAL MODAL - IFM
 
-A mathematical architecture of worlds.
-
+A mathematical architecture of worlds
 This document is an overview of the model in its first version. 
 
 In memory of Kooli Mans, who dedicates this document to humanity for its proper use.
 
 ## INTRODUCTION ##
 
-The purpose of the Information Fundamental Modal (IFM) is to set out a theoretical physics in which information constitutes a foundation of reality. It presents a complete, layered relational architecture extending from information to matter, with explicit mathematical formulations at each level and a principle for indexing multiple worlds within a common structure. Each layer builds on the preceding one, either by deriving new consequences or by extending its formulation. Faithful to its own method, the IFM starts from existing information and draws on quantum mechanics, quantum field theory, special and general relativity, and other established knowledge.
+The Information Fundamental Modal (IFM) develops a theoretical physics in which information is a foundation of reality. Its aim is to describe the architecture of multiple universes through a common framework extending from foundational information to physical manifestations and matter. The framework includes a principle for indexing multiple worlds within the same relational architecture. It draws on existing knowledge, including quantum mechanics, quantum field theory, special relativity and general relativity, to formulate questions about information and derive consequences that can be calculated.
 
-The IFM starts from the working premise that information has reached a singularity and that enough data are available to construct a model capable of mapping the full architecture of the dimensions. The model is designed to simulate almost every detail of what can exist within the structure of multiple universes, including possible material and non-material manifestations, independently of whether the information is classified as past, present or future. This capacity is intended to widen human knowledge and accelerate its development. In the long-range vision of the IFM, this process may converge toward the unification of all information, a convergence regarded within the program as potentially inevitable.
+The IFM is organized in layers. Each layer has an explicit mathematical formulation and develops or extends the results of the preceding layers. A single relational framework connects the formation of structures, entanglement, memory, propagation and prediction. This continuity matters because a rule established at one level can constrain what becomes possible at another. The long-range aim is to represent and simulate, in increasing detail, material manifestations, non-material informational structures and their admissible alternatives. The calculations presented in this publication establish specific parts of that wider architecture within defined domains.
 
-Information can be imagined as a book. The pages are universes, the lines are waves, and the characters are nodes. The links within and across them form a mesh. Much of that mesh can remain invisible from any given viewpoint, yet it allows the wider architecture to retain both the information being sought and the relations through which it is sought. A character may belong to a line that an observer can read, while part of its provenance remains accessible through another relation in the same book.
+The program adopts the working premise that information has reached a singularity in the development of knowledge. On this view, enough information is already available to begin constructing a model of the full dimensional architecture. As more relations become identifiable and accessible, the model could widen the scope of human knowledge and accelerate its development. The long-range vision is a possible convergence toward the unification of all information, regarded within the program as potentially inevitable. The singularity and this convergence express the IFM's view of the trajectory of knowledge. The equations establish results about how information is organized, transformed, preserved and accessed.
 
-A single relational framework serves the study of entanglement, memory, propagation, prediction and other informational processes. These subjects are commonly treated in separate frameworks. The IFM connects them through a common mathematical condition. The accessible relations must distinguish every admissible alternative that would change the answer to the question being asked. The same condition applies to the formation of structures, the inference of what may manifest and the recovery of preserved content, independently of temporal labels or current manifestation. The existence of a relation, its accessibility and its physical readout are distinct properties of the architecture.
+Information can be imagined as a book. The pages are universes, the lines are waves, and the characters are nodes. The links within and across the pages form a mesh. Much of that mesh can remain invisible from a given viewpoint, yet it carries both the information being sought and the relations through which it can be found. A character may belong to a line that an observer can read, while part of its provenance remains available through another relation elsewhere in the same book.
 
-Entanglement illustrates the shift in what the IFM regards as fundamental. Two entangled nodes are distinct projections of the same relational source. The shared relation is the fundamental unit. Each projection can have its own observable properties while preserving that common source. The formulation "shared source, distinct manifestations" gives a precise account of what is shared and what remains distinct, beyond the labels "hidden variable" or "same particle". Direct mathematical demonstrations establish which properties an incomplete measurement can determine, which observable is being specified, and where a temporal interpretation would mischaracterize the relation. These distinctions follow from the calculations and have quantitative consequences within the model.
+The interpretation of entanglement illustrates the shift in what the IFM treats as fundamental. Two entangled nodes are distinct projections of a shared relational source. The shared relation is the fundamental unit of description. Each manifestation can have its own accessible properties while preserving a common origin and joint constraints. This formulation makes it possible to calculate which properties are fixed by the shared relation, what an incomplete measurement can determine, and which questions require access to additional relations. It also distinguishes the timing of an external readout from the constitutive relation already shared by the two projections.
 
-Version 1.0 deliberately presents the results that have been published at its stage. Other versions are being developed in parallel. A question marked open in version 1.0 describes the scope of this publication alone. It may already be addressed or resolved in work on a later version. The breadth of the architecture comes from the continuity between its layers, from foundational informational relations through to the conditions of material manifestation.
+The same mathematical condition governs recovery and prediction. The accessible relations must distinguish every admissible alternative that would change the answer to the question being asked. If all compatible configurations give the same answer, the requested property is determined, even when the complete configuration remains unknown. This criterion can be applied to preserved information, a present manifestation or a possible future manifestation. The temporal label does not enter the criterion itself. For each application, the architecture must still specify which relations exist, which are accessible and what a particular observation can read. When several outcomes remain compatible with the available relations, a probability prediction also requires a distribution over those outcomes.
 
-Physical experimentation falls outside the scope of IFM version 1.0. Experiments in related fields provide reference points, and independent material confirmation can follow separately. The model is assessed through the explanatory power, coherence, scope and reproducibility of its demonstrations. The sensitivity of available instruments limits what can currently be tested materially. The validity of a mathematical deduction rests on its stated assumptions and on the argument that follows from them.
+The IFM builds on established science to identify informational structures that existing formal descriptions may leave implicit. Material experiments in relevant fields provide reference points for comparison. Version 1.0 presents the published theoretical constructions, their derivations, numerical results and conditions for reproduction. Independent material confirmation falls outside the scope of this version. The sensitivity of existing instruments affects which physical consequences can currently be tested. The mathematical standing of a deduction rests on its stated assumptions and the validity of the argument.
+
+The research questions identified as open in version 1.0 describe the boundary of this publication. Later versions can extend the architecture, resolve questions left open here or revise the assumptions used to formulate them. Version 1.0 provides an explicit account of what has been established at this stage and of the relations through which the model can be developed further.
 
 
- ## INDEX ##
+## INDEX ##
 
 1. The architecture of United Information
    1.1 Nodes, projections and the initiator
@@ -64,14 +65,17 @@ Physical experimentation falls outside the scope of IFM version 1.0. Experiments
     10.1 Propagating circulation and archive access
     10.2 The curtain within United Information
     10.3 Instrument-free reading, influence, recovery and prediction
-11. Conclusion
+11. Preliminary Conclusion
+12. Reality Tests (on request)
+13. The Double Mirror
+14. The Information Wave and the Qubit
+
 Appendix A. Standalone reproduction recipes
 Appendix B. Public scientific reference points
+Appendix X. Explanations of physical and metaphysical phenomena (on request)
 
-12. Explanations of physical and metaphysical phenomena
 
-
- ## READING THE RESULTS ##
+## READING THE RESULTS ##
 
 A postulate specifies the architecture proposed by IFM. An exact deduction establishes what follows within an explicit domain. A numerical result reports a computed value or finite enumeration. A physical correspondence maps a mathematical realization to observables of an established theory or defines a proposed signature. These statuses are indicated where the distinctions affect what can be inferred. Numerical residuals are reported as arithmetic checks. Limits, identities and exact ranks are justified separately.
 
@@ -80,7 +84,7 @@ Notation is in plain text. I is the identity, dagger means adjoint, ^T denotes t
 
 ========================================================================
 
- ## 1. THE ARCHITECTURE OF UNITED INFORMATION ##
+## 1. THE ARCHITECTURE OF UNITED INFORMATION ##
 
 
 1.1 Nodes, projections and the initiator
@@ -142,7 +146,7 @@ Enumerate the 2048 parent sign assignments and build the product labels as sums 
 
 ========================================================================
 
- ## 2. INTERNAL INSTANTANEITY, SELF-OBSERVATION AND GEOMETRY ##
+## 2. INTERNAL INSTANTANEITY, SELF-OBSERVATION AND GEOMETRY ##
 
 
 2.1 Constitutive and external relations
@@ -237,7 +241,7 @@ Use e0, ten transverse unit axes e_j and 45 normalized pair sums (e_j+e_k)/sqrt(
 
 ========================================================================
 
- ## 3. ACCESS, MANIFESTATION AND REVERSIBLE REGULATION ##
+## 3. ACCESS, MANIFESTATION AND REVERSIBLE REGULATION ##
 
 
 3.1 The mirror law of manifestation
@@ -354,7 +358,7 @@ Evaluate the three-coordinate solutions directly. For the rank result use the ra
 
 ========================================================================
 
- ## 4. RELATIONAL DYNAMICS, COLLECTIVE FORMATION AND PROPAGATION ##
+## 4. RELATIONAL DYNAMICS, COLLECTIVE FORMATION AND PROPAGATION ##
 
 
 4.1 Local continuation and the exact discrete wave
@@ -457,7 +461,7 @@ Keep the archive anchored at a single node with fixed mobile stiffness for the c
 
 ========================================================================
 
- ## 5. ENTANGLEMENT AND RELATIONAL DETERMINISM ##
+## 5. ENTANGLEMENT AND RELATIONAL DETERMINISM ##
 
 
 5.1 A shared source and distinct manifestations
@@ -524,7 +528,7 @@ Enumerate the binary constraint fibers and compare them with the row-space rule.
 
 ========================================================================
 
- ## 6. FUNDAMENTAL MEMORY AND SELECTIVE RECONSTRUCTION ##
+## 6. FUNDAMENTAL MEMORY AND SELECTIVE RECONSTRUCTION ##
 
 
 6.1 Identity, fusion and provenance
@@ -639,7 +643,7 @@ For the witness theorem, enumerate all nonempty subsets of a 3-by-3 relation tab
 
 ========================================================================
 
- ## 7. FORMATION, OBSERVATION AND PREDICTION ##
+## 7. FORMATION, OBSERVATION AND PREDICTION ##
 
 
 7.1 Necessity and admissible active formation
@@ -743,7 +747,7 @@ Build the admissible domain before evaluating predictions. Group configurations 
 
 ========================================================================
 
- ## 8. EFFECTIVE INTERACTIONS AND ENERGETIC NORMALIZATION ##
+## 8. EFFECTIVE INTERACTIONS AND ENERGETIC NORMALIZATION ##
 
 
 8.1 Response and the signature of hidden interactions
@@ -842,7 +846,7 @@ For the action bound use K orthogonal target records and initialize the memory i
 
 ========================================================================
 
- ## 9. TENSOR AND ELECTROMAGNETIC MANIFESTATIONS ##
+## 9. TENSOR AND ELECTROMAGNETIC MANIFESTATIONS ##
 
 
 9.1 Tensor polarization, source and normalization
@@ -1050,6 +1054,8 @@ A causal benchmark verified by high-precision diagonalization is
 
 For this benchmark, the upper gradient-energy bound divided by c^2 lies approximately 5.86e-16 below one. At 1 kHz, the leading dispersive term reproduces the exact shift of omega^2 to better than 1e-10 in relative terms along the three reference directions. The finite-frequency ratio R is much more sensitive to higher orders because it divides two small directional differences. In this realization, at 1 kHz the exact change of R from 3/4 is about +4.24e-12, whereas the isolated asymptotic correction is about -5.35e-21. The quartic angular contribution to propagation phase is therefore the observable of practical interest.
 
+The long-wavelength expansion and the full causal matrix have different domains of use. For the benchmark above, the scale f_transition = v*Omega/(2*pi*sqrt(g)) is about 3.48e5 Hz. At 10 and 20 GHz, use the exact matrix or its validated high-frequency limit. At those frequencies the lower tensor branch is approximately linear with a direction-dependent speed. An extrapolation of the low-frequency cubic phase law would overestimate the two-frequency phase residual of Section 13.6.
+
 For comparison with gravitational-wave dispersion analyses, the leading coefficient is approximately
 
     A4(n) = -Q(n)/(hbar*c)^2
@@ -1066,9 +1072,9 @@ The realization connects the formation rule, the admissible external directions,
 The decisive observational quantity is a direction-dependent contribution to propagation phase proportional to f^3 at leading order. A common orientation must account for the effect across events. Once the propagation parameters are calibrated, the same tensor branch determines the gravitational-to-electromagnetic phase mismatch of Section 9.4.
 
 
-Public explanation
+Public explanation and use through thought
 
-Imagine a network in which two shortest permitted steps can combine into another step of the same length. On a cubic layout, the first directions that permit the required 120-degree combination lie along face diagonals. A wave supported by those directions slows most along the body diagonals. Over a long journey, the difference accumulates as a change in the timing of successive parts of the wave. The prediction is that signals arriving from different directions share the same angular pattern.
+Imagine a network in which two shortest permitted steps can combine into another step of the same length. On a cubic layout, the first directions that permit the required 120-degree combination lie along face diagonals. A wave supported by those directions slows most along the body diagonals. Over a long journey, the difference accumulates as a change in the timing of successive parts of the wave. The prediction is that signals arriving from different directions share the same angular pattern. As a reasoning exercise, an observer can use the existing directional measurements to separate a common delay from the distinctive pattern. Choosing which directions to compare can sharpen an inference or a prediction without requiring a new measurement in thought.
 
 
 Reproduction conditions
@@ -1078,7 +1084,6 @@ Reproduction conditions
 3. Construct the seven-by-seven matrix M for each tensor polarization. Use the six directions (e_i + e_j)/sqrt(2) and (e_i - e_j)/sqrt(2) for i < j. Track the branch originating at omega = 0.
 4. Check both causal inequalities independently of the series expansion. For the numerical benchmark, evaluate omega^2 - v^2*k^2 directly or use high precision to resolve this small difference.
 5. Calibrate v, Omega and D separately from the angular test. For astronomical comparison, include event distances, redshifts and a single common orientation of the cubic axes.
-
 
 
 
@@ -1353,7 +1358,7 @@ https://doi.org/10.1088/1475-7516/2024/05/051
 
 ========================================================================
 
- ## 10. CIRCULATION, THE CURTAIN AND ACCESS THROUGH THOUGHT ##
+## 10. CIRCULATION, THE CURTAIN AND ACCESS THROUGH THOUGHT ##
 
 
 10.1 Propagating circulation and archive access
@@ -1444,7 +1449,7 @@ Supply the two binary clues in the curtain example, or the parity and five produ
 
 ========================================================================
 
- ## 11. CONCLUSION ##
+## 11. PRELIMINARY CONCLUSION ##
 
 
 The consolidated IFM begins with United Information and assumes two relation types. An internal relation is instantaneous because it constitutes a shared informational property. External propagation is derived in an explicit mirror dynamics, with finite arrival order and a physical speed scale when calibrated. Observation is a selective reading within the same architecture. Its active weight, discriminatory power and number of independent directions can evolve differently.
@@ -1455,11 +1460,594 @@ In the physical realizations, signed incidence produces collective modes and a w
 
 The curtain captures the continuity of the whole theory. An internal distinction can survive a loss of direct visibility. When another accessible relation supplies the missing distinction, the information can be read through a new combination of views while the direct propagation channel remains separate. The same architecture contains the object, the trace, the observer and the relation by which the trace becomes readable.
 
+13. THE DOUBLE MIRROR AND THE GEOMETRY OF RELATIONAL ACCESS
 
+IFM investigates how information constitutes and connects structures across levels of manifestation. This section treats the double mirror as two complementary views available to an active, non-archived node. The node's relations are already established. The question is which of those relations become readable through a given configuration of the mirror.
+
+Methodological rule. The theoretical significance of a deduction is assessed by its assumptions, derivation, explanatory reach and reproducibility, independently of the present availability of a material test. The section distinguishes exact mathematical results, numerical checks and proposed physical correspondences.
+
+Throughout this section, 4- names the first four modeled sectors, 5+ names the remaining seven, and 4-/5 names a joint reading. Eleven sectors define the realization studied here. An opening is a family of permitted readings. The existence of a relation, the ability to infer its value and the occurrence of its manifestation are separate properties of that relation.
+
+SECTION INDEX
+
+13.1  Isolation and the criterion for readable information
+13.2  The three openings and their overlap
+13.3  Intermediate openings and complete profile reconstruction
+13.4  Selection and transport of the seven-sector angular mode
+13.5  The quadrupole carried by mixed relations
+13.6  Coherent indirect measurement and the tensor-to-light test
+
+
+13.1  ISOLATION AND THE CRITERION FOR READABLE INFORMATION
+
+Theoretical foundation
+
+Closing a manifestation channel changes the readings available to the node. A relation can persist while every remaining reading is insensitive to it. Conversely, two complementary readings can distinguish a relation whose value is ambiguous in either alone. The same criterion applies to an archived trace, an already established relation and a constraint on a possible manifestation.
+
+Mathematical formulation
+
+    Omega = set of admissible node states
+    R(x) = available readings of state x
+    q(x) = target relation or information
+    C(y) = {x in Omega such that R(x) = y}
+
+    q is determined by y iff q is constant on C(y).
+
+For affine readings B*x = y and a linear target P*x over GF(2), the possible target values form an affine set with dimension:
+
+    delta = rank([B; P]) - rank(B)
+    number of distinct target values = 2^delta
+
+If complete acquisition is defined to require effective manifestation in every one of eleven sectors, let m_j be 1 when the required manifestation has occurred in sector j and 0 otherwise. Under that completion rule:
+
+    complete = product over j = 1 to 11 of m_j
+
+A target can be inferable while a required manifestation is still absent. The completion rule is an additional hypothesis of this protocol. The number of sectors alone supplies no count of independent distinctions because several manifestations can encode the same distinction.
+
+A dynamical opening can also occur while 4- remains available. In a two-mode realization of the selected readout, let g5 be the 5+ weight, g4 = 1-g5, b = +/-1 the target sign, and x in [-1,1] an uncontrolled 4- contrast:
+
+    g5(s) = eta*sin(Omega*s)^2
+    S = g4*x + mu*g5*b
+    Pr(output +) = (1+S)/2
+
+Here 0 <= mu <= 1 is the surviving 5+ contrast, and s indexes the opening dynamics. The target sign is distinguishable from the mean for every x when mu*g5 > g4. For mu = 1 in this regime, the worst-case probability of a correct single normalized readout is g5. A physical interpretation of s requires a separate calibration.
+
+Principal numerical results
+
+An exhaustive binary check used 2,048 states of eleven registers. The direct readings x1 through x4 fixed 15 nonzero parity relations and left 128 states compatible with each reading. Adding A = x1 XOR x5 XOR x6 and B = x2 XOR x6 XOR x7 fixed 63 nonzero parity relations and left 32 states per reading. The target x5 XOR x7 became exact because it equals A XOR B XOR x1 XOR x2. The factor 63/15 = 4.2 counts determinable parity relations in this example.
+
+With eta = 0.901 and mu = 1, the two-mode readout retains 9.90 percent 4- weight at the 5+ maximum. Its worst-case success is at least 90 percent during about 2.1213 percent of each cycle, as a fraction of the evolution parameter. This is a readout probability in the two-mode protocol. The geometric rank fraction of the next subsection has a different denominator.
+
+Scientific importance and potential consequences
+
+This provides an exact test for whether isolation has preserved a usable route to a target. A surviving relation with no detectable distinction yields no recovery in the prescribed readout. A surviving joint reading can yield exact recovery without reconstruction of the entire node. The same test separates an exact prediction from an observed completion.
+
+Public explanation and use through thought
+
+Several explanations can fit the same clues. If every one gives the same answer to the question at hand, the answer can be inferred. A person can retrieve or predict a relation by comparing complementary clues already at hand, and influence the inquiry by changing the question or the order of comparison. An inference made in thought belongs to this criterion when the necessary clues are already available.
+
+Conditions for reproduction
+
+Enumerate x1 through x11 in {0,1}. Group states first by the four direct readings and then by the six joint readings. Test each nonzero parity label for constancy in every group. Track the manifestation indicators separately when applying the optional completion rule. For the short opening, evaluate the fraction of phases with sin(Omega*s)^2 >= 0.90/0.901. It is 2*arccos(sqrt(0.90/0.901))/pi.
+
+
+13.2  THE THREE OPENINGS AND THEIR OVERLAP
+
+Theoretical foundation
+
+The pentagonal viewpoint construction represents one node by a common directional profile. Pure openings probe directions within one sector. The mixed opening probes cross-sector terms that vanish at every pure direction. This geometric realization counts independent parameters of the directional profile.
+
+Mathematical formulation
+
+    F(u) = b^T*u + u^T*C*u
+    ||u|| = 1
+    C = C^T
+
+The profile has 11 linear and 66 quadratic parameters. With 4 and 7 directions in the two sectors its block dimensions are:
+
+    4- block = 4 + 4*5/2 = 14
+    5+ block = 7 + 7*8/2 = 35
+    cross-sector block = 4*7 = 28
+    full profile = 77
+
+Use a common axis e0 in 4-. In each sampled plane let u(theta,v) = cos(theta)*e0 + sin(theta)*v. Let L, M and H be the row spaces of the pure 4-, mixed and pure 5+ readings, respectively. Their ranks and overlaps are calculated by stacking the corresponding readout rows.
+
+Principal numerical results
+
+    Opening or combination          Rank     Share of the full profile
+    4- only                           14       18.181818... percent
+    4-/5 only                         70       90.909090... percent
+    5+ only, separately evaluated     35       45.454545... percent
+    4- and 5+                         49       63.636363... percent
+    4- and 4-/5                       77      100 percent
+    5+ and 4-/5                       71       92.207792... percent
+
+The pure openings share zero independent rows. The mixed opening shares 7 with 4-, 34 with 5+, and 42 with the two pure openings combined. The additional joint overlap has an explicit representative:
+
+    S = cos(theta)^2*C_00 + sin(theta)^2*trace(C_5+)/7
+
+The mixed opening reads S. The two pure openings read its two terms separately. Any two of these three readings determine both terms when sin(theta)*cos(theta) is nonzero.
+
+For a sector split into a lower and b_upper upper directions, the same fixed-angle design gives:
+
+    rank_upper = b_upper*(b_upper+3)/2
+    rank_mixed = rank_upper + a*(b_upper+2) - 1
+
+Hence rank_mixed = 2*rank_upper exactly when b_upper = 2*a - 1 for a and b_upper positive. The split 4 + 7 satisfies this condition. The repeating percentages follow from the simplified fractions 2/11, 10/11 and 5/11.
+
+Scientific importance and potential consequences
+
+Together the pure openings leave a 28-dimensional cross-sector block unresolved. The mixed opening supplies all 28 missing directions when its readings are appended to the pure ones. The overlap calculation distinguishes information repeated across openings from information accessible only through a specified combination. It also separates geometric channel weights from the rank of the information recovered.
+
+Public explanation and use through thought
+
+Looking at two sets of features separately can leave their relationship unknown. A viewpoint that compares the two together can reveal that relationship. With existing clues, the same reasoning helps identify which comparison is likely to add information and which would repeat a distinction already established.
+
+Conditions for reproduction
+
+Index coordinates e0 through e10, with e0 through e3 in 4-. Form 55 transverse directions using e1 through e10 and all normalized pair sums of these ten axes. Use theta = +36, -36, +144 and -144 degrees. The pure 4- design consists of the six entirely lower transverse planes and the common reading e0, yielding 25 rows. The 49 remaining planes yield the 196 mixed rows. For independent 5+ readings use the seven upper axes with both signs and their normalized pair sums. Use feature columns u_i and u_i*u_j for i <= j. In exact arithmetic, the mixed rank is 11 linear terms, 10 common-axis cross terms and 49 independent even quadratic combinations.
+
+
+13.3  INTERMEDIATE OPENINGS AND COMPLETE PROFILE RECONSTRUCTION
+
+Theoretical foundation
+
+Changing an inclination varies the relative weights of terms already present in a reading. Changing the coupled directions can expose a parameter that was absent from all previous readings. Each action is useful when it adds a row outside the space already read.
+
+Mathematical formulation
+
+    novelty(w | M) = rank([M; w]) - rank(M)
+
+Write c = cos(theta), s = sin(theta). From the four sign-related views of a plane, the even diagonal combination is c^2*C_00 + s^2*C_vv. A second inclination resolves the two terms when its squared sine and cosine have a different ratio. The remaining transverse block requires readings on different planes.
+
+Principal numerical results
+
+The 36-degree mixed design has rank 70. One additional reading at 15 degrees or at 60 degrees, in a plane joining e0 to an upper axis, raises the rank to 71. The two choices address the same missing distinction. Six further mixed directions raise it successively to 72, 73, 74, 75, 76 and 77. In each of these last six readings the squared 5+ projection is only sin(36 degrees)^2/5 = 6.909830... percent.
+
+Scientific importance and potential consequences
+
+Complete reconstruction of this quadratic profile is possible with mixed readings alone when their inclinations and coupled directions are allowed to vary. For a specific target, the relevant stopping point is when its row lies in the measured span. Full profile reconstruction may require more readings than that target. Effective manifestation is evaluated by the separate criterion in 13.1.
+
+Public explanation and use through thought
+
+Changing the angle of a question can separate two possible explanations that previously gave the same answer. If the gap instead concerns a relationship never compared, a different pair of clues is needed. A person can apply this distinction to organize recall and inference without requiring a physical instrument.
+
+Conditions for reproduction
+
+After the 196 mixed rows of 13.2, append u(15 degrees,e4). Form six lower transverse vectors v from e1, e2 and e3 and their three normalized pair sums. For each v append u(36 degrees,(2*v+e4)/sqrt(5)). These are seven additional mixed rows. Use the same profile columns and check the incremental ranks.
+
+
+13.4  SELECTION AND TRANSPORT OF THE SEVEN-SECTOR ANGULAR MODE
+
+Theoretical foundation
+
+The eleven-sector count allows several rotational realizations. A concrete selection protocol uses opposite pentagonal views to resolve parity, removes the ordinary dipole and tests closure of the remaining odd readings under rotations. Preservation during transport is then a separate test of the link between nodes.
+
+Mathematical formulation
+
+Five equally spaced azimuths alias angular orders 2 and 3. Adding their antipodes makes the even and odd parts distinguishable. For a seven-dimensional odd, dipole-free residual space, require stability under two 72-degree rotations whose axes meet at 120 degrees. The product rotation has angle phi satisfying:
+
+    2*cos(phi/2) = (11 + sqrt(5))/8
+
+The algebraic trace of this value is 11/4. It would be an integer if phi were a rational multiple of pi, because the value would be a sum of roots of unity. Powers of the product are dense in rotations about its axis. Conjugating by a generating rotation supplies a second nonparallel axis. Stability under both generators thus implies stability under all spatial rotations. The lowest odd angular degree after removing the dipole is degree 3, with dimension 7, so it fills the residual space under these assumptions.
+
+For transport use the IFM reflection and reciprocal exchange with A the nodal embedding:
+
+    R = 2*A*A_dagger - I
+    M = A_dagger*S*A
+    K_0 = I
+    K_1 = M
+    K_(n+1) = 2*M*K_n - K_(n-1)
+
+With P4 and P7 denoting the sector projections, a pure seven-sector component remains in that sector in all compressed readings iff P4*M*P7 = 0. Necessity follows at step one. Sufficiency follows because every K_n is a polynomial in M.
+
+Principal numerical results
+
+Five azimuths yield rank 5 for a planar profile through angular order 3. Ten antipodal azimuths yield rank 7. A spherical realization used 40 views and an eleven-column angular basis, with a Gram identity residual below 1.5e-15. At q = 0.36, a matching relay transmitted amplitude 0.18 to the adjacent node in the original angular mode with zero dipole leakage in exact arithmetic. A reciprocal relay interchanging that mode and its aligned dipole instead gave dipole amplitude -0.18, or 3.24 percent of the initial squared amplitude in that output.
+
+Scientific importance and potential consequences
+
+Reciprocity allows both behaviors. A pulse in the degree-three sector and a dipole measurement one link away can distinguish preservation from mixing. The exact zero in the preserving case applies to transport in this realization. Independent mixed readout at the receiver can verify that the degree-three component arrived.
+
+Public explanation and use through thought
+
+A clue may retain its form when passed on, or it may become readable under a different description. Keeping track of how it changed helps distinguish its origin from the form in which it becomes accessible. In reasoning from supplied clues, this can be tested by checking what each intervening rule preserves.
+
+Conditions for reproduction
+
+Use four Gauss-Legendre latitudes in z and ten azimuths per latitude, with azimuths spaced by 36 degrees. Weight each direction by its normalized quadrature weight. Use the constant, the three linear harmonics and an orthonormal basis of seven degree-three harmonics. Embed the basis into stationary, left and right ports with squared weights 1-q, q/2 and q/2. For the preserving relay, swap corresponding angular channels. For the mixing relay, swap the selected degree-three and aligned dipole directions with a minus sign and leave the other angular directions fixed when relaying. Run the same reflection and reciprocal exchange in both cases.
+
+
+13.5  THE QUADRUPOLE CARRIED BY MIXED RELATIONS
+
+Theoretical foundation
+
+Under the rotational realization of 13.4, the seven upper directions are represented by symmetric trace-free rank-three tensors. The mixed block couples these directions to a scalar and a vector in 4-. There is a unique rotationally equivariant quadrupolar projection of this block up to normalization. The two transverse polarizations give its proposed interface with the tensor port.
+
+Mathematical formulation
+
+For the spatial part G_a;bcd of the mixed block define:
+
+    Q_ij = sum over a of G_a;aij
+    h_TT = gamma*Q_TT  if Q is calibrated to the tensor port
+
+The last three indices of G are symmetric and trace-free. Under rotations the vector-times-rank-three part decomposes into angular degrees 2, 3 and 4, with dimensions 5, 7 and 9. The scalar-times-rank-three part contributes the remaining 7. The contraction selects the five-dimensional degree-two part. Equivalently, for a calibrated mixed readout S(n) = sum of G_a;bcd*n_a*n_b*n_c*n_d:
+
+    Q_ij = (35/2)*mean_on_sphere[(n_i*n_j - delta_ij/3)*S(n)]
+
+Principal numerical results
+
+The projection ranks are 28 to 5 for the quadrupole and 28 to 2 after transverse projection at fixed propagation direction. The angular reconstruction reproduced the contraction to within 7e-18 in the numerical example. A nonzero degree-four tensor generated by x^4 - 6*x^2*y^2 + y^4 has exactly zero contraction. In a calibrated linear port, reversing the sign of the same quadrupole reverses the complex field and gives a pi phase shift wherever the output is nonzero.
+
+Scientific importance and potential consequences
+
+The realization predicts a polarization selection rule and a null comparison between two structured mixed perturbations of equal norm. The null comparison is independent of the absolute conversion gain. Fixing the gain requires an independently specified correspondence between the reconstructed quadrupole and the physical tensor port.
+
+Public explanation and use through thought
+
+Two configurations may look the same when each side is examined alone while differing in how the sides are related. A joint comparison can reveal that difference. With an explicit rule and accessible clues, a person can infer which relationship would produce a given response and which would leave that response unchanged.
+
+Conditions for reproduction
+
+Use real symmetric trace-free tensors on three spatial axes. Construct the 28 mixed directions, apply the contraction, then apply the transverse trace-free projection with propagation along z. For the dark case use a fully symmetric tensor with xxxx and yyyy components equal to 1 and all permutations of xxyy equal to -1. For a bright comparison use an input whose contraction is proportional to diag(1,-1,0). Equalize the input norms before comparing.
+
+
+13.6  COHERENT INDIRECT MEASUREMENT AND THE TENSOR-TO-LIGHT TEST
+
+Theoretical foundation
+
+Two coherent samples of the same mode can reveal a relation through their relative phase. The double-mirror construction compares the samples in a common readout. Two magnetic conversion regions give a candidate physical implementation for the tensor projection of Section 13.5. Inverse Gertsenshtein conversion supplies the electromagnetic output. The proposed discriminant is the difference between the tensor and electromagnetic propagation phases.
+
+The causal tensor branch of Section 9.2 matches the face-centered-cubic reference at low frequency. At radio and millimeter frequencies, its exact active-latent matrix determines the prediction. The photon remains exactly luminal in vacuum within the free quadratic realization of Section 9.4. A plasma or a dispersive receiver changes the reference wave number and must be modeled or calibrated separately.
+
+
+Mathematical formulation
+
+For two sampled amplitudes A and B, let gamma_env be the overlap of the states left unobserved by the paths. The balanced output difference is:
+
+    J = conj(A)*B*gamma_env
+    D_phi = 2*Re(exp(i*phi)*J)
+
+A controlled delay tau of one path gives alpha = omega*tau. Measurements with no added delay and one added delay give:
+
+    Re(J) = D_0/2
+    Im(J) = (D_0*cos(alpha) - D_1)/(2*sin(alpha))
+
+This inversion requires sin(alpha) != 0 and a nonzero calibrated path overlap. For the separate discrete relay of Section 13.4, a measurement of the one-link propagation phase can test:
+
+    q_measured = [1 - cos(omega*tau)]/[1 - cos(k*a)]
+
+For two matched weak converters separated by D, compare the complex outputs after calibration of the electromagnetic reference:
+
+    Delta_k = k_T - k_EM
+    Phi(omega,n) = D*Delta_k(omega,n)
+    Xi(omega,n) = Phi(2*omega,n) - 2*Phi(omega,n)
+
+The incident phase cancels at each frequency. A delay proportional to frequency cancels in Xi. In vacuum use k_EM = omega/c. At low frequency the FCC-matched tensor branch has:
+
+    F(n) = n_x^4 + n_y^4 + n_z^4
+    Q_FCC(n) = b^2*[3 - F(n)]/24
+
+    k_T(omega,n) = omega/v + (Q_FCC(n)/2)*(omega/v)^3 + O(omega^5)
+    Xi(omega,n) = 3*D*Q_FCC(n)*(omega/v)^3 + O(omega^5)
+
+This gives Xi([111])/Xi([100]) = 4/3 in the low-frequency limit. That ratio concerns this asymptotic phase term.
+
+For finite frequencies, solve the eigenvalue problem of Section 9.2 for k_T on the incident lower branch. Let Z be its squared active metric projection. Section 9.4 gives, for an incident flux normalized to the complete tensor eigenmode:
+
+    P_zone = Z*[4*pi*G*B_transverse^2*L^2/(mu0*c^4)]
+             * sinc(Delta_k*L/2)^2
+
+    sinc(x) = sin(x)/x
+    sinc(0) = 1
+
+If local incident metric strain already supplies the input normalization, its active content is already included. The expression above uses total eigenmode flux.
+
+Reversing the magnetic field in one zone reverses its conversion amplitude. For matched complex amplitudes whose phase difference is Phi:
+
+    Z_same = A1 + A2
+    Z_opp = A1 - A2
+    Z_opp/Z_same = -i*tan(Phi/2)
+
+The complex ratio retains the sign of a small mismatch. The power ratio is tan(Phi/2)^2. A second electromagnetic wave can serve as a coherent phase reference in the receiver. For a vacuum comparison, keep this reference on and block the signal input. A single photon in the selected mode is distinguished from vacuum through quadrature statistics measured over repeated trials.
+
+
+Principal numerical results
+
+The separate discrete relay recovers q = 0.36 at three wave numbers, including with calibrated overlap magnitude 0.60. Orthogonal path records give a zero phase-sensitive difference within numerical precision.
+
+For the causal tensor benchmark of Sections 9.2 and 9.4, use:
+
+    b = 15 micrometres
+    v/c = 1 - 1e-15
+    g/c^2 = 1e-15
+    Omega = sqrt(12)*g/(v*b) = approximately 0.0692341 rad/s
+    p = 4*g^2/(5*v^2)
+    D = 10 m
+    L = 1 m for each zone
+    B_transverse = 10 T
+
+The transition scale is approximately 3.48e5 Hz. The exact matrix gives:
+
+    Frequencies          Direction       Phi at first f       Xi
+    1 and 2 kHz          [100]           2.09585e-19 rad     5.17845e-24 rad
+    1 and 2 kHz          [111]           2.09586e-19 rad     6.90460e-24 rad
+    10 and 20 GHz        [100]           3.14377e-12 rad     9.54269e-22 rad
+    10 and 20 GHz        [111]           3.30588e-12 rad     9.54269e-22 rad
+
+The low-frequency expansion reproduces the kilohertz Xi values to about 2e-9 in relative terms. At 10 and 20 GHz the exact branch is in its high-frequency regime, with Z approximately 0.50 and P_zone approximately 4.13e-36. The near equality of the two displayed GHz residuals follows from removal of the dominant linear phase by Xi. The un-subtracted phase Phi still differs between the two directions. The original simple-cubic lattice examples and low-frequency FCC extrapolations do not give the GHz phase of this causal benchmark.
+
+
+Scientific importance and potential consequences
+
+The coherent comparison distinguishes a change of propagation speed from the residual dispersion that survives subtraction of a linear delay. Near the low-frequency limit, the direction-dependent cubic residual tests the FCC angular law. At GHz frequencies, the useful comparison must be chosen from the exact branch. For this benchmark, Xi removes almost all of the phase, including its dominant directional contribution. A calibrated comparison of Phi along different directions retains that contribution, subject to control of reference delays and the branch composition of the incident signal.
+
+Magnetic reversal supplies an independent null and a sign-sensitive comparison at field level. The small conversion probability determines the sensitivity required for this implementation. It does not change the theoretical distinction between the observables. Connecting a detected tensor-mode phase to the information wave of Section 14 requires the source-to-quadrupole correspondence.
+
+
+Public explanation and use through thought
+
+Two samples from one wave can be compared without knowing where its phase started. Reversing one magnetic field changes the sign of its contribution to the comparison. If the two samples keep the same phase, their difference vanishes. A reference wave at the receiver allows the remaining field to be read.
+
+In reasoning from existing information, the same comparison can isolate a distinction hidden by a common delay or a shared assumption. The choice of what to compare can improve inference, recall or prediction without changing the underlying traces.
+
+
+Conditions for reproduction
+
+1. Calibrate the relative complex responses of the two receivers and the delay used to recover the quadratures. Verify the null with a phase-matched reference and account for coherent path overlap and phase wrapping.
+
+2. At each frequency set k_EM = omega/c for the vacuum benchmark. For an actual medium use its calibrated photon wave number from the same frequency and polarization.
+
+3. For [100] and [111], the lower branch of the causal matrix can be solved with a two-by-two reduction. Use d = 1/2 and S4 = 1 along [100], or d = 2/3 and S4 = 4/3 along [111]:
+
+       A_lat = Omega^2 + p*d*k^2
+       V2 = g^2*S4*k^4
+       W = sqrt(A_lat^2 + 4*V2)
+       shift = -2*V2/(A_lat + W)
+       omega_T(k)^2 = v^2*k^2 + shift
+       Z = (1 + A_lat/W)/2
+
+   Solve omega_T(k_T) = omega at each frequency. Use higher precision for Delta_k and especially for Xi, which subtract nearly equal terms. For other directions use the full matrix of Section 9.2.
+
+4. Evaluate the conversion with the Z factor for full eigenmode flux. If more than one tensor branch arrives coherently, propagate and sum their complex amplitudes before forming the observable. Keep the simple-cubic reference, the low-frequency expansion and the exact causal branch separate.
+
+14. THE INFORMATION WAVE AND ITS MANIFESTATION AS A QUBIT
+
+IFM investigates how an architecture of relations can carry distinctions beyond those available through a particular manifestation. This section proves two claims in an explicit double-mirror realization. A qubit can manifest only part of a relation. A reversible relay can also transfer a distinction distributed across eleven sectors to a coherent qubit read entirely at the sector-11 output.
+
+In this section, an information wave is represented by a coherent state of relational modes. A sector is a coordinate or subsystem of the eleven-sector representation used for the proof. The construction requires a defined preparation, a specified relay and a terminal readout. Its algebra determines the outcome under those conditions. A physical correspondence requires a separate account of how a node acquires the preparation and implements the relay.
+
+Methodological rule. The theoretical importance of a result is evaluated by its assumptions, derivation, explanatory reach and reproducibility, independently of whether current instruments can test it. Exact results, numerical checks and physical hypotheses are identified throughout.
+
+
+SECTION INDEX
+
+14.1  A qubit as a partial manifestation of a relation
+14.2  A distinction requiring all eleven sectors
+14.3  Exact coherent transfer to the sector-11 output
+14.4  The selection of the terminal opening
+14.5  Conditions for a physical qubit
+
+
+14.1  A QUBIT AS A PARTIAL MANIFESTATION OF A RELATION
+
+Theoretical foundation
+
+The double mirror can give different readings of the same underlying relation. A reading of a two-dimensional output can be complete as a description of that output and still leave a distinction in the node unresolved. A comparison of complete output states tests this more strongly than a comparison of measurements in one basis.
+
+Mathematical formulation
+
+Let B and D denote orthonormal relational directions. Let chi be an arbitrary normalized qubit. Each relational direction admits the same state chi in a two-dimensional mode space. Prepare:
+
+    chi = alpha*|0> + beta*|1>
+    abs(alpha)^2 + abs(beta)^2 = 1
+
+    Psi_plus  = (B + D)/sqrt(2) tensor chi
+    Psi_minus = (B - D)/sqrt(2) tensor chi
+
+The preparation states are orthogonal. The direct opening reads only B. Its transfer on this mode space is the projection onto B followed by an isometry into the output, which can be realized by the balanced mirror law of Section 3.1. Both preparations give output amplitude chi/sqrt(2). Including a separately marked no-output event, the two preparations produce the same accessible density operator:
+
+    rho_direct = (1/2)*|no output><no output|
+                 + (1/2)*|chi><chi|
+
+The two terms occupy orthogonal output sectors. The state of the qubit conditioned on manifestation is exactly |chi><chi> in both cases. Equality of the full accessible density operators implies equal probabilities for every measurement on this output.
+
+Now apply one internal reflection in the B,D plane before reading:
+
+    r = cos(pi/8)*B + sin(pi/8)*D
+    R = 2*|r><r| - I
+
+    R*(B + D)/sqrt(2) = B
+    R*(B - D)/sqrt(2) = D
+
+The reflection acts as the identity on chi. With both complementary exits available, the exit label gives the sign, and the qubit at either exit still has state chi.
+
+Principal numerical results
+
+For the direct opening, the manifestation probability is exactly 50 percent in both cases. The difference between the two conditional qubit density matrices is zero. After reflection, the B exit has probability 100 percent for Psi_plus and zero for Psi_minus. The D exit gives the complementary results. A numerical check used abs(alpha)^2 = 0.30, abs(beta)^2 = 0.70 and a relative phase of pi/2. The two direct density matrices were identical, and the numerical residual at the dark exit was below 1e-31.
+
+Scientific importance and potential consequences
+
+The example is an existence proof that a qubit can be a partial manifestation of a relation. The distinction outside the first output lies in the relative phase between two pathways. The mixed mirror makes that distinction accessible without changing the qubit already carried by either pathway. Matching the manifestation rates as well as the density matrices prevents the direct opening from distinguishing the cases simply by counting successful readings. This proof places no numerical lower bound on an elementary unit of information.
+
+Public explanation and use through thought
+
+Two situations can give exactly the same answer to every question about one visible feature. A comparison that joins two pathways may reveal how those situations differ. In reasoning from clues, this means testing whether a question examines the relationship itself. An observer can influence the inquiry by choosing that comparison, recover a distinction from complementary clues, or predict the answer once the available clues rule out the alternatives.
+
+Conditions for reproduction
+
+Use a four-dimensional input with ordered basis B tensor |0>, B tensor |1>, D tensor |0>, D tensor |1>. Represent the direct transfer by the row map <B| tensored with the two-dimensional identity. Construct both outputs and include the no-output flag. Apply R tensored with the identity before repeating the readout. Compare the full direct density operators before comparing their manifestation counts. Use separate preparations for the two readout protocols, or apply the reflection before an irreversible record is made.
+
+
+14.2  A DISTINCTION REQUIRING ALL ELEVEN SECTORS
+
+Theoretical foundation
+
+The previous construction exhibits a hidden relative phase. A stricter example distributes that phase across the whole eleven-sector node. It tests when a global distinction can survive in the architecture while every proper subset of sectors gives identical readings for the two preparations.
+
+Mathematical formulation
+
+Use one binary basis in each sector and define:
+
+    L0 = (|00000000000> + |11111111111>)/sqrt(2)
+    L1 = (|00000000000> - |11111111111>)/sqrt(2)
+
+Let S be a nonempty proper subset of the sectors and Sbar its complement. The difference between the two full density operators consists only of the cross terms:
+
+    |L0><L0| - |L1><L1|
+        = |0^11><1^11| + |1^11><0^11|
+
+Tracing over Sbar removes both terms because at least one omitted sector has <1|0> = 0. Hence:
+
+    rho_S(L0) = rho_S(L1)
+        = [|0^S><0^S| + |1^S><1^S|]/2
+
+Every measurement supported on S therefore has identical statistics for L0 and L1. In contrast, let X_j exchange |0> and |1> in sector j. The joint observable is:
+
+    X_global = X_1*X_2*...*X_11
+    X_global*L0 = +L0
+    X_global*L1 = -L1
+
+Principal numerical results
+
+There are 2^11 - 2 = 2,046 nonempty proper subsets. For the specified two preparations, the reduced-state difference is exactly zero in each. With equal prior weights, every procedure restricted to one such subset has a best discrimination probability of 50 percent. The ideal joint measurement of X_global distinguishes the two preparations with probability 100 percent.
+
+Scientific importance and potential consequences
+
+This result gives an exact meaning to the requirement that the distinction depend on all eleven sectors. It concerns the sign distinguishing L0 and L1. In a general coherent input alpha*L0 + beta*L1, some other properties of the amplitudes can remain visible in a proper subset. The complete recovery of both amplitudes, including their relative phase, is established by the relay in 14.3. This construction supplies a control for any proposed readout that claims to recover the specified sign before the missing contribution has become available.
+
+Public explanation and use through thought
+
+Every incomplete collection of clues can look identical in two cases while the agreement between all the clues gives a definite answer. The check is to find whether omitting any clue leaves the two cases indistinguishable. This helps an observer decide whether an inference or prediction is supported and what additional relation must be recovered.
+
+Conditions for reproduction
+
+Construct the two density matrices and trace out any nonempty complement. Alternatively, check the partial trace term by term using the binary basis overlap. Apply X_global to both state vectors. To reproduce the subset count, enumerate the masks from 1 through 2,046.
+
+
+14.3  EXACT COHERENT TRANSFER TO THE SECTOR-11 OUTPUT
+
+Theoretical foundation
+
+A sequence of reversible mirror operations can transfer the distributed distinction to one port. The decisive test is that the other output sectors end in the same state for both logical inputs. Otherwise, those sectors could retain a record that distinguishes the two branches and reduce the coherence of the output qubit.
+
+Mathematical formulation
+
+Let H be the Hadamard reflection:
+
+    H*|0> = (|0> + |1>)/sqrt(2)
+    H*|1> = (|0> - |1>)/sqrt(2)
+
+Apply H in all eleven sectors. It maps L0 to the uniform superposition of binary words with even parity and L1 to the uniform superposition of words with odd parity. Each word has amplitude 1/32 within the corresponding state.
+
+Next apply nearest-neighbor controlled XOR operations in order, from the link 1 to 2 through the link 10 to 11. Each gate updates the target by XOR with the current value of its control and preserves the control. The resulting bit in sector j is the prefix parity:
+
+    p_j = x1 XOR x2 XOR ... XOR xj
+
+This map is bijective because x1 = p_1 and xj = p_(j-1) XOR p_j for j >= 2. Holding p_11 fixed leaves every ten-bit word (p_1,...,p_10) exactly once. Define U as the eleven initial reflections followed by this relay and write J = |+> tensor ... tensor |+> over the first ten outputs. Then:
+
+    U*L0 = J tensor |0>_11
+    U*L1 = J tensor |1>_11
+
+    U*(alpha*L0 + beta*L1)
+        = J tensor (alpha*|0>_11 + beta*|1>_11)
+
+The last identity follows by linearity. The same factor J occurs for both branches, so tracing over the first ten outputs preserves all off-diagonal coherence of the qubit in sector 11. The measurement corresponding to the global sign is:
+
+    U_dagger*Z_11*U = X_1*X_2*...*X_11
+
+Principal numerical results
+
+The exhaustive check covered all 2,048 words. There were no incorrect final parities, and all 1,024 internal prefix words occurred once for each output value. In a complex test input with branch weights of 30 and 70 percent and relative phase pi/2, the sector-11 output retained both weights and the same phase. Its off-diagonal matrix element was -i*sqrt(0.21), approximately -0.45825757*i, and its purity was one within arithmetic precision.
+
+Scientific importance and potential consequences
+
+The relay is an exact coherent transfer of a logical qubit from a distributed encoding to a local output. An ordinary measurement of all individual X outcomes followed by multiplication can determine the sign for L0 or L1, but the calculation here preserves an arbitrary superposition of the two encodings. This distinction is essential for identifying a qubit rather than a previously measured binary result. Ten link crossings specify the order of a nearest-neighbor construction. The identities impose no physical duration or date.
+
+Public explanation and use through thought
+
+The relay gathers one relationship from many clues and places it where a single reading can find it. The construction also retains the phase between two possible answers when no intermediate reading has fixed one of them. In reasoning with known clues, the corresponding practical lesson is to preserve alternatives until the final comparison and to change the order of comparison if doing so retains distinctions that a premature choice would discard.
+
+Conditions for reproduction
+
+For each of the 2,048 words, compute its prefix parities and group by p_11. Check that each group contains each possible first-ten-output word exactly once. To verify phase preservation, evolve both L0 and L1 and take the partial trace of their linear combination over the first ten outputs. A numerical implementation can use H and controlled XOR directly. Controlled XOR is obtained from a controlled sign by conjugating the target with H. Both H and the controlled sign have the form of Hermitian reflections. Implement the crossing schedule through the ordered neighbor links specified above.
+
+
+14.4  THE SELECTION OF THE TERMINAL OPENING
+
+Theoretical foundation
+
+The need for eleven contributions and the location of the final readout are different features. The first comes from the relational state. The second comes from the direction of the relay and from its accessible terminal port. A local, uniform update makes it possible to investigate the change of opening without selecting a new mirror setting at every site.
+
+Mathematical formulation
+
+An initialized carrier with prefix value p meets a local basis value x. Use the same reversible update at every site:
+
+    (incoming p, local x) -> (stored p, outgoing p XOR x)
+
+The deposited record gives the previous prefix and the outgoing carrier gives the updated prefix. Both original data can be recovered from these two values. Initialize the carrier to zero, pass it along the chain and read it at the terminal port. This realizes the same parity accumulation as in 14.3, with the initial zero appearing as a fixed record. The retained prefix states of the two logical inputs are identical.
+
+For a general readout, let E_11 describe an outcome measured only at the terminal port, and let V be the internal evolution. The outcome distinguishes the two preparations precisely when:
+
+    Pr(E_11 | L0) - Pr(E_11 | L1)
+        = 2*Re(<1^11|V_dagger*E_11*V|0^11>)
+
+is nonzero. This matrix element gives a criterion for a change of opening. For the specified hidden sign, an evolution that only changes populations while leaving the two branch amplitudes distinguishable in the retained record cannot reveal the sign by that outcome.
+
+Principal numerical results
+
+The uniform local update was checked in both directions. In each run, 1,024 distinct retained prefix words accompanied either logical value. The output reproduced the 30/70 percent test with relative phase pi/2 to within 2e-15 in the density matrix. The forward chain read the qubit at sector 11, and the reversed chain read it at sector 1. With the final link omitted from the ordered relay, the sector-11 sign measurement had the same probabilities for the two basis preparations.
+
+Scientific importance and potential consequences
+
+The opening becomes effective when the accessible readout has support on the required relational distinction. On a chain with only nearest-neighbor transfer, it cannot discriminate the two preparations while its backward support excludes a sector. The forward and reverse constructions give a test of what selects the output: the routing and boundary conditions must select the endpoint. If the preparation, dynamics and measurement permissions are invariant under a symmetry exchanging two endpoints, their paired readouts have identical statistics. A preference for sector 11 must therefore follow from a corresponding asymmetry or from an independently specified convergence rule in the IFM architecture.
+
+Public explanation and use through thought
+
+A conclusion becomes possible when the last indispensable clue reaches the same comparison as the others. Changing the route changes where that comparison ends. An observer working from existing information can identify the missing clue and choose a sequence of comparisons that brings the clues together. The change of route influences accessibility and need not alter the underlying evidence.
+
+Conditions for reproduction
+
+Implement the local update on amplitudes with the carrier initialized to zero. Retain every deposited prefix register. Compute the final carrier density matrix for the complex input of 14.3, first with order 1 through 11 and then with the reversed order. Repeat the ordered gate construction of 14.3 without the link 10 to 11 and compare the two sector-11 readouts. The no-bypass assumption applies to the test in which a necessary link is absent.
+
+
+14.5  CONDITIONS FOR A PHYSICAL QUBIT
+
+Theoretical foundation
+
+The proof above concerns an information wave represented by a coherent pair of distributed relational states. It gives the conditions under which that state is read as a qubit. The physical proposal made in the preceding sections provides a separate interface: two coherent tensor polarizations can be transferred to two electromagnetic polarizations by the same calibrated conversion law. The preparation of the incident tensor state and the transfer at the port are separate parts of that proposal.
+
+Mathematical formulation
+
+In an ideal passive quantization of the two-polarization converter, let |T0> and |T1> be the two tensor input polarizations and let |gamma0> and |gamma1> be the corresponding one-photon output polarizations. Correct the fixed polarization rotation in defining the output labels. For one incident tensor excitation and optical vacuum at the input, the map is:
+
+    (alpha*|T0> + beta*|T1>) tensor |vac>
+        -> r*(alpha*|T0> + beta*|T1>) tensor |vac>
+           + s*|vac_T> tensor (alpha*|gamma0> + beta*|gamma1>)
+
+    abs(r)^2 + abs(s)^2 = 1
+
+Both output polarizations share s and the same residual tensor vacuum. Conditioned on conversion, the outgoing photon therefore preserves the incident qubit. Conservation of total excitation number also establishes that if the optical input is vacuum, at least one tensor excitation must enter for this port to produce a photon. An incident state with exactly one excitation suffices. It is possible to select one photon at the output from a larger input occupation.
+
+Principal numerical results
+
+In the ideal model, a single conversion has conditional polarization fidelity one whenever abs(s) is nonzero. If p = abs(s)^2 is set to 0.1471032621 in a dimensionless check, two incident excitations with the same polarization give one converted photon with probability 2*p*(1-p) = approximately 25.0928 percent. This number illustrates the occupation statistics of the converter. A physical efficiency must be calculated for the selected fields, modes and propagation geometry.
+
+Scientific importance and potential consequences
+
+The calculations provide three independently verifiable requirements for the proposed physical interpretation. The relational preparation must populate the selected tensor pair. The conversion must preserve coherence between the two polarizations. The receiver must distinguish a one-photon event from vacuum and higher occupation when testing the one-photon encoding. The first requirement remains an additional dynamical question for the IFM node. The constructive proof in 14.1 through 14.4 establishes access and coherent localization in the specified model and does not require an assumption about the efficiency of a material detector.
+
+Public explanation and use through thought
+
+A detector can report one of two outcomes although the relation that led to that outcome admits many other readings. Comparing the outcomes of well-chosen questions can reveal which aspect was accessible and which remains uncertain. Thinking can recover or predict a conclusion when the relevant clues are already present. The preparation of a physical polarization state requires a physical interaction that supplies the specified input to the port.
+
+Conditions for reproduction
+
+Use the linear, passive and equal-gain regime for both polarizations. Prepare equivalent output modes apart from their known polarization rotation. Confirm a common residual state for the two conversion branches. Test the readout in the reference, diagonal and circular polarization bases using repeated preparations. Keep the probability of obtaining an output distinct from the conditional polarization fidelity. A test of the source requires an independent dynamical preparation and occupation estimate for the incident tensor modes.
 
 ========================================================================
 
- ## APPENDIX A. STANDALONE REPRODUCTION RECIPES ##
+## APPENDIX A. STANDALONE REPRODUCTION RECIPES ##
 
 
 The recipes define the inputs and expected outputs needed to reproduce key results. Use exact arithmetic for finite-field membership and rank. For floating-point checks record the arithmetic tolerance and the matrix condition number. A small residual and an exact equality answer different questions.
@@ -1627,7 +2215,7 @@ For actual numerical verification, compare each number to its own defining obser
 
 ========================================================================
 
- ## APPENDIX B. PUBLIC SCIENTIFIC REFERENCE POINTS ##
+## APPENDIX B. PUBLIC SCIENTIFIC REFERENCE POINTS ##
 
 
 [B1] N. D. Mermin, Extreme quantum entanglement in a superposition of
